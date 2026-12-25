@@ -1,0 +1,668 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>GIFTORA - Cửa hàng quà tặng</title>
+
+    <style>
+        body {
+            background-color: #fff6f9;
+            color: #684456;
+            font-family: Arial;
+            margin: 0;
+        }
+
+        header {
+            background-color: #f3c5d6;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            color: #a63f6b;
+            font-size: 45px;
+            letter-spacing: 5px;
+        }
+
+        header p {
+            font-size: 17px;
+            color: #87556d;
+        }
+
+        nav {
+            background-color: #d985a7;
+            text-align: center;
+            padding: 17px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px;
+        }
+
+        nav a:hover {
+            background-color: #b94e7c;
+        }
+
+        h2 {
+            color: #b34d79;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        h3 {
+            color: #a64c73;
+        }
+
+        .banner {
+            background-color: #ffe2ec;
+            text-align: center;
+            padding: 55px 20px;
+            margin: 20px;
+            border: 2px solid #edbfd0;
+        }
+
+        .banner h2 {
+            font-size: 32px;
+        }
+
+        .banner p {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .nut {
+            background-color: #c85f89;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border: 1px solid #c85f89;
+        }
+
+        .nut:hover {
+            background-color: #a83f6d;
+        }
+
+        .gioithieu {
+            background-color: white;
+            padding: 25px;
+            margin: 20px;
+            border: 2px solid #efc6d5;
+            line-height: 1.8;
+        }
+
+        .danhmuc {
+            text-align: center;
+            background-color: #ffeaf1;
+            padding: 20px;
+            margin: 20px;
+        }
+
+        .danhmuc a {
+            color: #a74770;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px;
+        }
+
+        .sanpham {
+            background-color: white;
+            border: 2px solid #f0c6d5;
+            padding: 12px;
+            margin: 8px;
+            text-align: center;
+            width: 210px;
+        }
+
+        .sanpham img {
+            width: 190px;
+            height: 160px;
+        }
+
+        .sanpham p {
+            line-height: 1.5;
+        }
+
+        .gia {
+            color: #d34e80;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        table {
+            margin: auto;
+            border-spacing: 12px;
+        }
+
+        .uudai {
+            background-color: #f9d3e0;
+            text-align: center;
+            padding: 30px;
+            margin: 20px;
+            border: 2px dashed #d985a7;
+        }
+
+        .uudai p {
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .banggia {
+            width: 90%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        .banggia th {
+            background-color: #d985a7;
+            color: white;
+            padding: 15px;
+        }
+
+        .banggia td {
+            border: 1px solid #e7b5c8;
+            padding: 13px;
+            text-align: center;
+        }
+
+        .banggia tr:nth-child(even) {
+            background-color: #fff0f5;
+        }
+
+        .huongdan {
+            background-color: white;
+            margin: 20px;
+            padding: 25px;
+            border: 2px solid #efc6d5;
+            line-height: 2;
+        }
+
+        .huongdan ol {
+            padding-left: 30px;
+        }
+
+        .lienhe {
+            background-color: #ffe7ef;
+            padding: 25px;
+            margin: 20px;
+            border: 2px solid #eab6ca;
+        }
+
+        input, textarea, select {
+            width: 90%;
+            padding: 12px;
+            margin: 8px;
+            border: 1px solid #dca2b8;
+        }
+
+        input[type="submit"] {
+            background-color: #c85f89;
+            color: white;
+            font-weight: bold;
+            width: 150px;
+        }
+
+        footer {
+            background-color: #d985a7;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            line-height: 1.8;
+        }
+
+        footer h2 {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- PHẦN ĐẦU TRANG -->
+
+<header>
+    <h1>GIFTORA</h1>
+    <p>THE ART OF GIVING - NGHỆ THUẬT TRAO QUÀ</p>
+    <p>Trao gửi yêu thương - Gắn kết cảm xúc</p>
+</header>
+
+<!-- THANH ĐIỀU HƯỚNG -->
+
+<nav>
+    <a href="#trangchu">TRANG CHỦ</a>
+    <a href="#gioithieu">GIỚI THIỆU</a>
+    <a href="#danhmuc">DANH MỤC</a>
+    <a href="#sanpham">SẢN PHẨM</a>
+    <a href="#uudai">ƯU ĐÃI</a>
+    <a href="#lienhe">LIÊN HỆ</a>
+</nav>
+
+<!-- TRANG CHỦ -->
+
+<div class="banner" id="trangchu">
+    <h2>WELCOME TO GIFTORA</h2>
+
+    <h3>MÓN QUÀ NHỎ - YÊU THƯƠNG LỚN</h3>
+
+    <p>
+        Mỗi món quà đều mang trong mình một câu chuyện.
+        Một bó hoa xinh xắn, một chú gấu bông đáng yêu
+        hay một chiếc hộp quà được chuẩn bị cẩn thận
+        đều có thể thay lời muốn nói.
+    </p>
+
+    <p>
+        GIFTORA luôn mong muốn đồng hành cùng bạn
+        trong những khoảnh khắc đặc biệt của cuộc sống.
+    </p>
+
+    <a class="nut" href="#sanpham">KHÁM PHÁ NGAY</a>
+</div>
+
+<!-- GIỚI THIỆU -->
+
+<h2 id="gioithieu">GIỚI THIỆU VỀ GIFTORA</h2>
+
+<div class="gioithieu">
+    <h3>1. Câu chuyện thương hiệu</h3>
+
+    <p>
+        GIFTORA là cửa hàng quà tặng hướng đến những
+        sản phẩm dễ thương, tinh tế và giàu ý nghĩa.
+        Chúng tôi tin rằng quà tặng không chỉ là một
+        món đồ vật mà còn là cách thể hiện tình cảm
+        và sự quan tâm dành cho những người thân yêu.
+    </p>
+
+    <h3>2. Sứ mệnh</h3>
+
+    <p>
+        Mang đến cho khách hàng những món quà đẹp,
+        chất lượng và phù hợp với nhiều dịp khác nhau.
+        GIFTORA mong muốn giúp mọi người dễ dàng
+        trao gửi yêu thương thông qua những lựa chọn
+        quà tặng độc đáo.
+    </p>
+
+    <h3>3. Giá trị thương hiệu</h3>
+
+    <ul>
+        <li>Sản phẩm đẹp mắt và có tính thẩm mỹ.</li>
+        <li>Chú trọng chất lượng và cách đóng gói.</li>
+        <li>Giá cả phù hợp với nhiều đối tượng.</li>
+        <li>Luôn đặt sự hài lòng của khách hàng lên hàng đầu.</li>
+        <li>Không ngừng sáng tạo và đổi mới sản phẩm.</li>
+    </ul>
+</div>
+
+<!-- DANH MỤC SẢN PHẨM -->
+
+<h2 id="danhmuc">DANH MỤC QUÀ TẶNG</h2>
+
+<div class="danhmuc">
+    <p>
+        <a href="#hoa">🌷 HOA TƯƠI</a>
+        <a href="#gaubong">🧸 GẤU BÔNG</a>
+        <a href="#hopqua">🎁 HỘP QUÀ</a>
+        <a href="#phukien">💗 PHỤ KIỆN</a>
+    </p>
+</div>
+
+<!-- SẢN PHẨM -->
+
+<h2 id="sanpham">BỘ SƯU TẬP SẢN PHẨM</h2>
+
+<h3 id="hoa" align="center">🌷 HOA TƯƠI</h3>
+
+<table>
+    <tr>
+        <td>
+            <div class="sanpham">
+                <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=400"
+                alt="Bó hoa hồng">
+
+                <h3>Bó hoa hồng pastel</h3>
+
+                <p>Hoa tươi nhẹ nhàng, thích hợp làm quà tặng sinh nhật.</p>
+
+                <p class="gia">150.000đ</p>
+
+                <a class="nut" href="#lienhe">Đặt mua</a>
+            </div>
+        </td>
+
+        <td>
+            <div class="sanpham">
+                <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?w=400"
+                alt="Bó hoa sinh nhật">
+
+                <h3>Bó hoa sinh nhật</h3>
+
+                <p>Thiết kế nổi bật, mang đến niềm vui bất ngờ.</p>
+
+                <p class="gia">200.000đ</p>
+
+                <a class="nut" href="#lienhe">Đặt mua</a>
+            </div>
+        </td>
+    </tr>
+</table>
+
+<h3 id="gaubong" align="center">🧸 GẤU BÔNG</h3>
+
+<table>
+    <tr>
+        <td>
+            <div class="sanpham">
+                <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=400"
+                alt="Gấu bông dễ thương">
+
+                <h3>Gấu bông dễ thương</h3>
+
+                <p>Món quà đáng yêu dành cho bạn bè và người thân.</p>
+
+                <p class="gia">120.000đ</p>
+
+                <a class="nut" href="#lienhe">Đặt mua</a>
+            </div>
+        </td>
+
+        <td>
+            <div class="sanpham">
+                <img src="https://images.unsplash.com/photo-1535572290543-960a8046f5af?w=400"
+                alt="Gấu bông mini">
+
+                <h3>Gấu bông mini</h3>
+
+                <p>Kích thước nhỏ gọn, dễ thương và tiện lợi.</p>
+
+                <p class="gia">85.000đ</p>
+
+                <a class="nut" href="#lienhe">Đặt mua</a>
+            </div>
+        </td>
+    </tr>
+</table>
+
+<h3 id="hopqua" align="center">🎁 HỘP QUÀ</h3>
+
+<table>
+    <tr>
+        <td>
+            <div class="sanpham">
+                <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=400"
+                alt="Hộp quà tình yêu">
+
+                <h3>Hộp quà tình yêu</h3>
+
+                <p>Thiết kế lãng mạn dành cho những dịp đặc biệt.</p>
+
+                <p class="gia">180.000đ</p>
+
+                <a class="nut" href="#lienhe">Đặt mua</a>
+            </div>
+        </td>
+
+        <td>
+            <div class="sanpham">
+                <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=400"
+                alt="Hộp quà cao cấp">
+
+                <h3>Hộp quà cao cấp</h3>
+
+                <p>Đóng gói sang trọng, phù hợp nhiều dịp tặng quà.</p>
+
+                <p class="gia">250.000đ</p>
+
+                <a class="nut" href="#lienhe">Đặt mua</a>
+            </div>
+        </td>
+    </tr>
+</table>
+
+<h3 id="phukien" align="center">💗 PHỤ KIỆN</h3>
+
+<table>
+    <tr>
+        <td>
+            <div class="sanpham">
+                <img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?w=400"
+                alt="Thiệp chúc mừng">
+
+                <h3>Thiệp chúc mừng</h3>
+
+                <p>Lưu giữ những lời chúc chân thành và ý nghĩa.</p>
+
+                <p class="gia">25.000đ</p>
+
+                <a class="nut" href="#lienhe">Đặt mua</a>
+            </div>
+        </td>
+
+        <td>
+            <div class="sanpham">
+                <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=400"
+                alt="Phụ kiện quà tặng">
+
+                <h3>Phụ kiện trang trí</h3>
+
+                <p>Giúp món quà thêm xinh xắn và độc đáo.</p>
+
+                <p class="gia">45.000đ</p>
+
+                <a class="nut" href="#lienhe">Đặt mua</a>
+            </div>
+        </td>
+    </tr>
+</table>
+
+<!-- BẢNG GIÁ -->
+
+<h2>BẢNG GIÁ SẢN PHẨM</h2>
+
+<table class="banggia">
+    <tr>
+        <th>STT</th>
+        <th>Tên sản phẩm</th>
+        <th>Danh mục</th>
+        <th>Giá bán</th>
+    </tr>
+
+    <tr>
+        <td>1</td>
+        <td>Bó hoa hồng pastel</td>
+        <td>Hoa tươi</td>
+        <td>150.000đ</td>
+    </tr>
+
+    <tr>
+        <td>2</td>
+        <td>Bó hoa sinh nhật</td>
+        <td>Hoa tươi</td>
+        <td>200.000đ</td>
+    </tr>
+
+    <tr>
+        <td>3</td>
+        <td>Gấu bông dễ thương</td>
+        <td>Gấu bông</td>
+        <td>120.000đ</td>
+    </tr>
+
+    <tr>
+        <td>4</td>
+        <td>Gấu bông mini</td>
+        <td>Gấu bông</td>
+        <td>85.000đ</td>
+    </tr>
+
+    <tr>
+        <td>5</td>
+        <td>Hộp quà tình yêu</td>
+        <td>Hộp quà</td>
+        <td>180.000đ</td>
+    </tr>
+
+    <tr>
+        <td>6</td>
+        <td>Hộp quà cao cấp</td>
+        <td>Hộp quà</td>
+        <td>250.000đ</td>
+    </tr>
+
+    <tr>
+        <td>7</td>
+        <td>Thiệp chúc mừng</td>
+        <td>Phụ kiện</td>
+        <td>25.000đ</td>
+    </tr>
+
+    <tr>
+        <td>8</td>
+        <td>Phụ kiện trang trí</td>
+        <td>Phụ kiện</td>
+        <td>45.000đ</td>
+    </tr>
+</table>
+
+<!-- ƯU ĐÃI -->
+
+<div class="uudai" id="uudai">
+    <h2>🎀 ƯU ĐÃI ĐẶC BIỆT TỪ GIFTORA</h2>
+
+    <p>
+        GIFTORA luôn dành tặng những ưu đãi hấp dẫn
+        để khách hàng có thêm nhiều lựa chọn.
+    </p>
+
+    <p>
+        <b>Ưu đãi 1:</b> Giảm giá 10% cho đơn hàng
+        từ 300.000đ.
+    </p>
+
+    <p>
+        <b>Ưu đãi 2:</b> Tặng thiệp chúc mừng
+        khi mua hộp quà.
+    </p>
+
+    <p>
+        <b>Ưu đãi 3:</b> Miễn phí gói quà
+        cho các đơn hàng đặc biệt.
+    </p>
+
+    <p>
+        Hãy lựa chọn món quà yêu thích và
+        gửi tặng những người bạn quan tâm!
+    </p>
+</div>
+
+<!-- HƯỚNG DẪN MUA HÀNG -->
+
+<h2>HƯỚNG DẪN ĐẶT HÀNG</h2>
+
+<div class="huongdan">
+    <h3>Quy trình mua hàng tại GIFTORA</h3>
+
+    <ol>
+        <li>Tham khảo các sản phẩm trên website.</li>
+
+        <li>Lựa chọn món quà phù hợp với nhu cầu.</li>
+
+        <li>Điền đầy đủ thông tin vào biểu mẫu đặt hàng.</li>
+
+        <li>Kiểm tra lại tên, số điện thoại và địa chỉ.</li>
+
+        <li>Liên hệ cửa hàng để xác nhận đơn hàng.</li>
+
+        <li>Nhận sản phẩm và thanh toán theo thỏa thuận.</li>
+    </ol>
+
+    <h3>Chính sách dành cho khách hàng</h3>
+
+    <ul>
+        <li>Sản phẩm được kiểm tra trước khi giao.</li>
+
+        <li>Hỗ trợ tư vấn lựa chọn quà tặng.</li>
+
+        <li>Đóng gói cẩn thận và đẹp mắt.</li>
+
+        <li>Hỗ trợ giải đáp thắc mắc của khách hàng.</li>
+    </ul>
+</div>
+
+<!-- BIỂU MẪU ĐẶT HÀNG -->
+
+<div class="lienhe" id="lienhe">
+    <h2>THÔNG TIN ĐẶT HÀNG</h2>
+
+    <p>
+        Vui lòng điền thông tin bên dưới
+        để cửa hàng có thể liên hệ với bạn.
+    </p>
+
+    <form action="#" method="post">
+
+        <p>Họ và tên khách hàng:</p>
+        <input type="text" name="hoten"
+        placeholder="Nhập họ và tên">
+
+        <p>Số điện thoại:</p>
+        <input type="tel" name="sodienthoai"
+        placeholder="Nhập số điện thoại">
+
+        <p>Email:</p>
+        <input type="email" name="email"
+        placeholder="Nhập địa chỉ email">
+
+        <p>Địa chỉ nhận hàng:</p>
+        <textarea name="diachi" rows="3"
+        placeholder="Nhập địa chỉ"></textarea>
+
+        <p>Chọn sản phẩm:</p>
+
+        <select name="sanpham">
+            <option>Bó hoa hồng pastel</option>
+            <option>Bó hoa sinh nhật</option>
+            <option>Gấu bông dễ thương</option>
+            <option>Gấu bông mini</option>
+            <option>Hộp quà tình yêu</option>
+            <option>Hộp quà cao cấp</option>
+            <option>Thiệp chúc mừng</option>
+            <option>Phụ kiện trang trí</option>
+        </select>
+
+        <p>Số lượng:</p>
+        <input type="number" name="soluong">
+
+        <p>Lời nhắn dành cho cửa hàng:</p>
+        <textarea name="ghichu" rows="4"
+        placeholder="Nhập lời nhắn của bạn"></textarea>
+
+        <p>
+            <input type="submit" value="GỬI THÔNG TIN">
+        </p>
+
+    </form>
+</div>
+
+<!-- CHÂN TRANG -->
+
+<footer>
+    <h2>GIFTORA</h2>
+
+    <p>THE ART OF GIVING</p>
+
+    <p>Trao gửi yêu thương - Gắn kết cảm xúc</p>
+
+    <p>Website cửa hàng quà tặng GIFTORA</p>
+
+    <p>Email: giftora@example.com</p>
+
+    <p>© 2026 GIFTORA. ALL RIGHTS RESERVED.</p>
+</footer>
+
+</body>
+</html>
